@@ -2,7 +2,7 @@
 <p align="center"><img width="691" height="768" alt="image" src="https://github.com/user-attachments/assets/e3dd4074-9083-4608-9db8-285b964e0e32" /></p>
 <p align="center"><em>"Do come back again."</em></p>
 <p align="center"><img width="683" height="54" alt="image" src="https://github.com/user-attachments/assets/2ef895cc-c247-44df-8015-25f970404139" /></p>
-<p align="center">🗝 toni .ᐟ    𓂃    <ins>they</ins>/<em>he</em>    𓂃    <ins><em>18yo</em></ins>    𓂃    music ed major ‧°𓏲ּ𝄢 </p>
+<p align="center">🗝 toni .ᐟ    𓂃    <ins>they</ins>/<em>he</em>    𓂃    <ins><em>19yo</em></ins>    𓂃    music ed major ‧°𓏲ּ𝄢 </p>
 <p align="center">
   <a href="https://en.pronouns.page/@cloudnymphs">pronouns</a> ‧ <a href="https://cloudnymphs.atabook.org/">atabook</a> ‧ <a href="https://cloudnymphs.straw.page/">strawpage</a>
 </p>
